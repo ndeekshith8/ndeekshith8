@@ -4,7 +4,6 @@
 
 <img src="assets/divider.svg" width="70%" alt=""/>
 
-<img src="assets/terminal.svg" alt="terminal intro" width="85%"/>
 
 </div>
 
