@@ -7,6 +7,16 @@
 
 </div>
 
+## 👋 About me
+
+I'm an AI/ML-focused developer building practical software across AI systems, full-stack applications, and data engineering. I enjoy turning ideas into useful products and learning by shipping projects.
+
+**Core toolkit:** Python · JavaScript · TypeScript · React · Tailwind CSS · FastAPI · PostgreSQL
+
+**Currently exploring:** Generative AI and Agentic AI.
+
+<div align="center"><img src="assets/divider.svg" width="70%" alt=""/></div>
+
 ## 🧠 How I think — AI systems
 
 <div align="center">
