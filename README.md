@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="assets/header.svg" alt="DK — AI Engineer, Full Stack Engineer, Data Engineer" width="100%"/>
+<img src="assets/header.svg" alt="DEEKSHITH — AI Engineer, Full Stack Engineer, Data Engineer" width="100%"/>
 
 <img src="assets/divider.svg" width="70%" alt=""/>
 
