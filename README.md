@@ -56,6 +56,11 @@ I'm an AI/ML-focused developer building practical software across AI systems, fu
 </table>
 </div>
 
+## 🧩 Project snapshots
+
+- **Smart Agriculture:** A role-based agriculture platform for farmers, equipment owners, agricultural experts, and administrators, built with React, FastAPI, and PostgreSQL.
+- **Smart Data Cleaner:** A data-cleaning application in development, focused on detecting data-quality issues, previewing user-selected cleaning steps, and exporting cleaned files.
+
 ## 📊 GitHub activity
 
 <div align="center">
